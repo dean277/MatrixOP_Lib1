@@ -1,6 +1,5 @@
 #include <stdio.h>
 #include "matrix_op.h"
-//oiujy
 
 static void print_mat(const char *title, const double M[SIZE][SIZE]) {
 	int r,c;
